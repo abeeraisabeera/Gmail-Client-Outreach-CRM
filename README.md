@@ -6,7 +6,6 @@
 > **Gmail client extraction and outreach CRM for agencies and business development teams.**  
 > Pull business-relevant emails from a company inbox, build per-client profiles, flag dormant accounts, and get a prioritized daily outreach list — no ML, no paid APIs beyond Gmail.
 
-**Suggested GitHub repo name:** `gmail-client-outreach-crm` (keywords: Gmail, client, outreach, CRM)
 
 ---
 
