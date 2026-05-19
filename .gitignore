@@ -1,0 +1,38 @@
+# OAuth & secrets — never commit
+credentials.json
+token.json
+
+# Pipeline runtime data
+pipeline_cache.db
+client_crm.db
+*.db
+emails_extracted.csv
+emails_extracted.xlsx
+client_profiles.json
+client_profiles.csv
+daily_outreach.csv
+*.log
+
+# Prototype notebook (local paths / owner emails)
+processing_email.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/

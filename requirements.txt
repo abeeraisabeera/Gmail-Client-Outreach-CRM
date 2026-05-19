@@ -1,0 +1,19 @@
+# Gmail Extraction Pipeline — Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── Google APIs ──────────────────────────────────────────────────────────────
+google-api-python-client>=2.120.0
+google-auth>=2.29.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+
+# ── HTML parsing ─────────────────────────────────────────────────────────────
+beautifulsoup4>=4.12.3
+lxml>=5.2.1           # faster BS4 backend (optional but recommended)
+
+# ── Data handling ─────────────────────────────────────────────────────────────
+pandas>=2.2.2
+openpyxl>=3.1.2       # Excel (.xlsx) support for pandas
+
+# ── Progress bar ─────────────────────────────────────────────────────────────
+tqdm>=4.66.4
